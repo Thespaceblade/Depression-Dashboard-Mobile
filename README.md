@@ -1,4 +1,8 @@
-# Depression Dashboard iOS
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="Depression Dashboard for iOS: my mood, calculated from my sports teams">
+</picture>
 
 Native iOS app for the Depression Dashboard, built with SwiftUI.
 
